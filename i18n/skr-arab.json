@@ -1,0 +1,29 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"vipstest": "VIPS سکیلنگ ٹیسٹ صفحہ",
+	"vipsscaler-desc": "VIPS ورت تے تھمب نیل بݨاؤ",
+	"vipsscaler-invalid-file": "منگی ڳئی فائل تے عمل کائنی تھی سڳیا۔ جانچو جو ایہ ایں وکی تے موجود ہے۔",
+	"vipsscaler-invalid-width": "تھمب نیل دی چوڑائی صفر توں وݙی تے فائل دی چوڑائی توں وݙی کائنی ہووݨی چاہیدی۔",
+	"vipsscaler-invalid-sharpen": "تیکھاپن دی مقدار صفر توں وݙا تے پنج توں چھوٹا عدد ہووݨا چاہیدا ہے۔",
+	"vipsscaler-thumb-error": "VIPS ݙتے ڳئے پیرامیٹراں نال تھمب نیل کائنی بݨا سڳیا۔",
+	"vipsscaler-form-legend": "VIPS سکیلنگ",
+	"vipsscaler-form-width": "تھمب نیل دی چوڑائی:",
+	"vipsscaler-form-file": "ایں وکی تے فائل:",
+	"vipsscaler-form-sharpen-radius": "تیکھاپن دی مقدار:",
+	"vipsscaler-form-bilinear": "دو لکیری سکیلنگ",
+	"vipsscaler-form-submit": "تھمب نیل بݨاؤ",
+	"vipsscaler-thumbs-legend": "بݨائے ڳئے تھمب نیل",
+	"vipsscaler-thumbs-help": "ہیٹھ ݙکھایا گیا تھمب نیل پہلے توں مقرر سکیلر نال بݨایا گیا ہئی۔ تھمب نیل تے اپݨا ماؤس گھماؤ تاں اوندا VIPS دے بݨائے ڳئے تھمب نیل نال موازنہ کر سڳو۔ ٻئی صورت وچ، تساں تھمب نیلاں دے درمیان بدلݨ کیتے ہیٹھ آلے چیک باکس تے کلک / ان کلک کر سڳدے او۔",
+	"vipsscaler-thumbs-switch-label": "پہلے توں مقرر تے VIPS سکیلنگ آؤٹ پٹ دے درمیان بدلݨ کیتے کلک کرو۔",
+	"vipsscaler-default-thumb": "پہلے توں مقرر سکیلر نال بݨایا گیا تھمب نیل",
+	"vipsscaler-vips-thumb": "VIPS نال بݨایا گیا تھمب نیل",
+	"vipsscaler-show-both": "ݙوہائیں تھمب نیل ݙکھاؤ",
+	"vipsscaler-show-default": "صرف پہلے توں مقرر تھمب نیل ݙکھاؤ",
+	"vipsscaler-show-vips": "صرف VIPS تھمب نیل ݙکھاؤ",
+	"action-vipsscaler-test": "VIPS سکیلنگ جانچ انٹرفیس [[Special:VipsTest]] ورتو",
+	"right-vipsscaler-test": "VIPS اسکیلنگ آزمائش انٹرفیس [[Special:VipsTest]] ورتو"
+}
